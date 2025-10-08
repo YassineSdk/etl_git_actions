@@ -1,9 +1,9 @@
 name: data-pipeline-workflow
 
 on:
-  push:
-  schedule:
-    - cron: "*/10 * * * *"  # runs at minute 2 of every hour
+  #push:
+  #schedule:
+  #  - cron: "*/10 * * * *"  # runs at minute 2 of every hour
   workflow_dispatch:
 
 jobs:
