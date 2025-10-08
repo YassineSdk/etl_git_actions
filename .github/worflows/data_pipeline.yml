@@ -1,0 +1,31 @@
+name: data-pipeline-workflow
+
+on:
+  push :
+  schedule:
+    - cron: "2 * * * *"
+
+jobs:
+  run-data-pipeline:
+    run-on: ubuntu-latest
+    steps:
+    - name: checkout repo content
+      uses: actions/checkout@v4
+      with :
+        token:${{secrets.PERSONAL_ACCESS_TOKEN}}
+    - name : setup python
+      uses: action/setup-python@v5
+      with :
+        python-version:'3.9'
+        cash:'pip'
+    - name : install dependencies
+      run : pip install -r requirements.txt
+    - name : Run data pipeline 
+      run: python data_pipeline.py
+
+
+
+
+
+
+

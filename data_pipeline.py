@@ -22,6 +22,3 @@ def send_email(to,subj,body):
     print("email sent successefuly")
 
 send_email("yassinesad31@gmail.com","testing github actions",f"hey we are just testing the github actions this email is sent in {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ")
-
-
-
